@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Tom da voz</title>
+<meta name="description" content="Descubra o tom de uma música cantando no microfone ou enviando uma gravação.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body><main>
+<h1>Qual é o tom da música?</h1>
+<svg id="wheel" viewBox="0 0 400 400" role="img" aria-label="Círculo de quintas com as notas mais cantadas"></svg>
+<div class="side">
+<div aria-live="polite"><div id="name">Cante um trecho</div><p id="msg">Uns 15 a 30 segundos, de preferência só a voz e até o fim da frase.</p></div>
+<div id="meter"><div id="track"><div id="bar"></div></div><p id="hear"></p></div>
+<div class="row"><button id="mic">Ouvir pelo microfone</button>
+<label class="file">Enviar gravação<input id="file" type="file" accept="audio/*,video/*"></label>
+<button id="reset">Recomeçar</button></div>
+<dl><div><dt>Nota agora</dt><dd id="now">–</dd></div><div><dt>Extensão</dt><dd id="range">–</dd></div><div><dt>Som analisado</dt><dd id="time">0 s</dd></div></dl>
+<section id="res" hidden><h2>Acordes do tom</h2><div id="chords"></div>
+<p id="alt" style="margin:14px 0"></p>
+<div class="row"><button id="play">Tocar o acorde do tom</button><button id="play2">Tocar a 2ª opção</button></div></section>
+<p class="tips">O acorde que soar como “chegada”, encaixando no fim da música, é o tom. Só a voz dá o resultado mais seguro; com instrumentos, a página usa o som inteiro. O áudio é analisado no seu aparelho e não é gravado.</p>
+</div></main>
+<script src="script.js"></script></body></html>
